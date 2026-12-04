@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohamedomar88.github.io/alquds-website/sitemap.xml
